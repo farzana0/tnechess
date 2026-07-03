@@ -1,0 +1,184 @@
+{
+  "seed": 0,
+  "generated_by": "06_exploratory",
+  "note": "EXPLORATORY, not pre-registered",
+  "elapsed_s": 0.64,
+  "aggregate_overlap_tests": {
+    "H1_tnshap": {
+      "observed_mean_overlap": 0.24333333333333332,
+      "null_mean_of_means": 0.14005433333333334,
+      "null_q975": 0.22000000000000003,
+      "p_one_sided": 0.008399160083991601
+    },
+    "H2_tnshap_random_control": {
+      "observed_mean_overlap": 0.12333333333333332,
+      "null_mean_of_means": 0.13954666666666668,
+      "null_q975": 0.22333333333333333,
+      "p_one_sided": 0.677032296770323
+    }
+  },
+  "h3_peak_audit": {
+    "legall_1750": [
+      {
+        "ply": 8,
+        "san": "g6",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": true
+      },
+      {
+        "ply": 11,
+        "san": "Bxf7+",
+        "is_capture": true,
+        "is_castling": false,
+        "gives_check": true,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 12,
+        "san": "Ke7",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      }
+    ],
+    "immortal_1851": [
+      {
+        "ply": 29,
+        "san": "Bxf4",
+        "is_capture": true,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 41,
+        "san": "Nxg7+",
+        "is_capture": true,
+        "is_castling": false,
+        "gives_check": true,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 42,
+        "san": "Kd8",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      }
+    ],
+    "evergreen_1852": [
+      {
+        "ply": 13,
+        "san": "O-O",
+        "is_capture": false,
+        "is_castling": true,
+        "gives_check": false,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 24,
+        "san": "Rb8",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      }
+    ],
+    "opera_1858": [
+      {
+        "ply": 5,
+        "san": "d4",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": true
+      },
+      {
+        "ply": 23,
+        "san": "O-O-O",
+        "is_capture": false,
+        "is_castling": true,
+        "gives_check": false,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 24,
+        "san": "Rd8",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      }
+    ],
+    "paulsen_morphy_1857": [
+      {
+        "ply": 9,
+        "san": "O-O",
+        "is_capture": false,
+        "is_castling": true,
+        "gives_check": false,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 10,
+        "san": "O-O",
+        "is_capture": false,
+        "is_castling": true,
+        "gives_check": false,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 16,
+        "san": "b5",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": true
+      },
+      {
+        "ply": 48,
+        "san": "Bxf2",
+        "is_capture": true,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      }
+    ],
+    "steinitz_bardeleben_1895": [
+      {
+        "ply": 7,
+        "san": "c3",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": true
+      },
+      {
+        "ply": 17,
+        "san": "O-O",
+        "is_capture": false,
+        "is_castling": true,
+        "gives_check": false,
+        "is_pawn_move": false
+      },
+      {
+        "ply": 36,
+        "san": "Kf7",
+        "is_capture": false,
+        "is_castling": false,
+        "gives_check": false,
+        "is_pawn_move": false
+      }
+    ]
+  },
+  "h3_peak_event_fractions": {
+    "is_capture": 0.2222222222222222,
+    "is_castling": 0.2777777777777778,
+    "gives_check": 0.1111111111111111,
+    "is_pawn_move": 0.2222222222222222
+  }
+}

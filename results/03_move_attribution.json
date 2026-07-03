@@ -1,0 +1,115 @@
+{
+  "seed": 0,
+  "generated_by": "03_move_attribution",
+  "elapsed_s": 0.17,
+  "stockfish_used": false,
+  "note": "stockfish not installed; engine comparison skipped",
+  "per_moment": [
+    {
+      "moment": "legall_1750@8",
+      "played_move": "Nxe5",
+      "played_rank": 3,
+      "n_legal": 35,
+      "played_percentile": 0.9411764705882353
+    },
+    {
+      "moment": "legall_1750@12",
+      "played_move": "Nd5#",
+      "played_rank": 5,
+      "n_legal": 38,
+      "played_percentile": 0.8918918918918919
+    },
+    {
+      "moment": "immortal_1851@34",
+      "played_move": "Bd6",
+      "played_rank": 8,
+      "n_legal": 52,
+      "played_percentile": 0.8627450980392157
+    },
+    {
+      "moment": "immortal_1851@40",
+      "played_move": "Nxg7+",
+      "played_rank": 1,
+      "n_legal": 40,
+      "played_percentile": 1.0
+    },
+    {
+      "moment": "immortal_1851@44",
+      "played_move": "Be7#",
+      "played_rank": 4,
+      "n_legal": 29,
+      "played_percentile": 0.8928571428571429
+    },
+    {
+      "moment": "evergreen_1852@36",
+      "played_move": "Rad1",
+      "played_rank": 36,
+      "n_legal": 58,
+      "played_percentile": 0.38596491228070173
+    },
+    {
+      "moment": "evergreen_1852@40",
+      "played_move": "Qxd7+",
+      "played_rank": 1,
+      "n_legal": 46,
+      "played_percentile": 1.0
+    },
+    {
+      "moment": "evergreen_1852@46",
+      "played_move": "Bxe7#",
+      "played_rank": 2,
+      "n_legal": 33,
+      "played_percentile": 0.96875
+    },
+    {
+      "moment": "opera_1858@18",
+      "played_move": "Nxb5",
+      "played_rank": 4,
+      "n_legal": 43,
+      "played_percentile": 0.9285714285714286
+    },
+    {
+      "moment": "opera_1858@24",
+      "played_move": "Rxd7",
+      "played_rank": 3,
+      "n_legal": 51,
+      "played_percentile": 0.96
+    },
+    {
+      "moment": "opera_1858@30",
+      "played_move": "Qb8+",
+      "played_rank": 3,
+      "n_legal": 46,
+      "played_percentile": 0.9555555555555556
+    },
+    {
+      "moment": "paulsen_morphy_1857@33",
+      "played_move": "Qxf3",
+      "played_rank": 3,
+      "n_legal": 48,
+      "played_percentile": 0.9574468085106383
+    },
+    {
+      "moment": "paulsen_morphy_1857@37",
+      "played_move": "Bh3",
+      "played_rank": 3,
+      "n_legal": 38,
+      "played_percentile": 0.9459459459459459
+    },
+    {
+      "moment": "steinitz_bardeleben_1895@32",
+      "played_move": "d5",
+      "played_rank": 19,
+      "n_legal": 38,
+      "played_percentile": 0.5135135135135135
+    },
+    {
+      "moment": "steinitz_bardeleben_1895@42",
+      "played_move": "Rxe7+",
+      "played_rank": 3,
+      "n_legal": 51,
+      "played_percentile": 0.96
+    }
+  ],
+  "median_played_percentile": 0.9459459459459459
+}

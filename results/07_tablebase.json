@@ -1,0 +1,67 @@
+{
+  "seed": 0,
+  "generated_by": "07_tablebase",
+  "elapsed_s": 92.4,
+  "KRvK": {
+    "built_s": 36.5,
+    "max_mate_in_moves": 16,
+    "n_win_positions": 175168,
+    "playout_validation": {
+      "ok": true,
+      "checked": 200
+    },
+    "fill_values": {
+      "zero": 0.0,
+      "mean": 18.729676653270005
+    },
+    "A1": {
+      "supported": false,
+      "witness": null
+    },
+    "A2": {
+      "shallow": {
+        "effective_rank": 12.166514507051083,
+        "n_positions": 93092,
+        "median_dtm_split": 19.0
+      },
+      "deep": {
+        "effective_rank": 9.138160580766092,
+        "n_positions": 82076,
+        "median_dtm_split": 19.0
+      },
+      "relative_difference": 0.33139644456008355,
+      "supported": true
+    }
+  },
+  "KQvK": {
+    "built_s": 48.1,
+    "max_mate_in_moves": 10,
+    "n_win_positions": 144508,
+    "playout_validation": {
+      "ok": true,
+      "checked": 200
+    },
+    "fill_values": {
+      "zero": 0.0,
+      "mean": 10.233315802585324
+    },
+    "A1": {
+      "supported": false,
+      "witness": null
+    },
+    "A2": {
+      "shallow": {
+        "effective_rank": 15.81524929205366,
+        "n_positions": 94716,
+        "median_dtm_split": 11.0
+      },
+      "deep": {
+        "effective_rank": 14.243087144659283,
+        "n_positions": 49792,
+        "median_dtm_split": 11.0
+      },
+      "relative_difference": 0.11038071532012556,
+      "supported": false
+    }
+  }
+}

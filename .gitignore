@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Data and scratch
+data/raw/
+results/scratch/
+*.ckpt
+*.pt
+*.pth
+*.npz
+*.h5
+
+
+# OS
+.DS_Store

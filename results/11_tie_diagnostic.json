@@ -1,0 +1,22 @@
+{
+  "seed": 0,
+  "fork_la2": {
+    "n": 50,
+    "true_triple_nonzero": 4,
+    "any_triple_nonzero": 4,
+    "true_is_max_when_any_nonzero": 4
+  },
+  "pin_la2": {
+    "n": 50,
+    "true_triple_nonzero": 48,
+    "any_triple_nonzero": 48,
+    "true_is_max_when_any_nonzero": 47
+  },
+  "skewer_la2": {
+    "n": 50,
+    "true_triple_nonzero": 22,
+    "any_triple_nonzero": 50,
+    "true_is_max_when_any_nonzero": 6
+  },
+  "note": "EXPLORATORY tie diagnostic, not pre-registered: fraction of positions with exactly-zero third-order indices under the 2-ply oracle"
+}

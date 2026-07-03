@@ -1,0 +1,162 @@
+{
+  "seed": 0,
+  "generated_by": "04_cp",
+  "elapsed_s": 12.45,
+  "h3_rank": 4,
+  "per_game": {
+    "legall_1750": {
+      "plies": 13,
+      "cp_rank4_rel_error": 0.2735442125457987,
+      "move_tensor_rank4_rel_error": 0.8320502943378437,
+      "peak_plies": [
+        8,
+        11,
+        12
+      ]
+    },
+    "immortal_1851": {
+      "plies": 45,
+      "cp_rank4_rel_error": 0.3374287413886632,
+      "move_tensor_rank4_rel_error": 0.9428090418492865,
+      "peak_plies": [
+        29,
+        41,
+        42
+      ]
+    },
+    "evergreen_1852": {
+      "plies": 47,
+      "cp_rank4_rel_error": 0.39037874761627495,
+      "move_tensor_rank4_rel_error": 0.9565007149587695,
+      "peak_plies": [
+        13,
+        24
+      ]
+    },
+    "opera_1858": {
+      "plies": 33,
+      "cp_rank4_rel_error": 0.2861780436039995,
+      "move_tensor_rank4_rel_error": 0.9374368674519704,
+      "peak_plies": [
+        5,
+        23,
+        24
+      ]
+    },
+    "paulsen_morphy_1857": {
+      "plies": 56,
+      "cp_rank4_rel_error": 0.4103652750817445,
+      "move_tensor_rank4_rel_error": 0.9543135242910921,
+      "peak_plies": [
+        9,
+        10,
+        16,
+        48
+      ]
+    },
+    "steinitz_bardeleben_1895": {
+      "plies": 49,
+      "cp_rank4_rel_error": 0.3163357366694724,
+      "move_tensor_rank4_rel_error": 0.9583148485695187,
+      "peak_plies": [
+        7,
+        17,
+        36
+      ]
+    }
+  },
+  "H3": {
+    "per_game": [
+      {
+        "observed": 0.3333333333333333,
+        "null_mean": 0.772,
+        "p": 0.5804195804195804,
+        "n_peaks": 3,
+        "game": "legall_1750",
+        "peak_plies": [
+          8,
+          11,
+          12
+        ]
+      },
+      {
+        "observed": 0.6666666666666666,
+        "null_mean": 0.5906666666666667,
+        "p": 0.27172827172827174,
+        "n_peaks": 3,
+        "game": "immortal_1851",
+        "peak_plies": [
+          29,
+          41,
+          42
+        ]
+      },
+      {
+        "observed": 0.0,
+        "null_mean": 0.707,
+        "p": 1.0,
+        "n_peaks": 2,
+        "game": "evergreen_1852",
+        "peak_plies": [
+          13,
+          24
+        ]
+      },
+      {
+        "observed": 0.0,
+        "null_mean": 1.116,
+        "p": 1.0,
+        "n_peaks": 3,
+        "game": "opera_1858",
+        "peak_plies": [
+          5,
+          23,
+          24
+        ]
+      },
+      {
+        "observed": 0.25,
+        "null_mean": 0.76225,
+        "p": 0.6813186813186813,
+        "n_peaks": 4,
+        "game": "paulsen_morphy_1857",
+        "peak_plies": [
+          9,
+          10,
+          16,
+          48
+        ]
+      },
+      {
+        "observed": 0.0,
+        "null_mean": 0.5683333333333332,
+        "p": 1.0,
+        "n_peaks": 3,
+        "game": "steinitz_bardeleben_1895",
+        "peak_plies": [
+          7,
+          17,
+          36
+        ]
+      }
+    ],
+    "stouffer": {
+      "z": -8.642707274952953,
+      "p": 1.0,
+      "n": 6
+    },
+    "mean_observed": 0.20833333333333334,
+    "mean_null": 0.7527083333333332
+  },
+  "exploratory_cross_game": {
+    "note": "NOT pre-registered; shared spatial components across games",
+    "stack_shape": [
+      6,
+      14,
+      8,
+      8,
+      19
+    ],
+    "rank4_rel_error": 0.3285437958557779
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "seed": 0,
+  "generated_by": "01_tensorize",
+  "elapsed_s": 0.4,
+  "games": {
+    "legall_1750": {
+      "title": "L\u00e9gal vs. Saint Brie, Paris 1750 (L\u00e9gal's mate)",
+      "plies": 13,
+      "game_tensor_shape": [
+        14,
+        8,
+        8,
+        19
+      ],
+      "move_tensor_shape": [
+        13,
+        64,
+        64,
+        5
+      ],
+      "nonzeros_game_tensor": 4598,
+      "max_move_operator_error": 0.0,
+      "final_material": -7.0
+    },
+    "immortal_1851": {
+      "title": "Anderssen vs. Kieseritzky, London 1851 (Immortal Game)",
+      "plies": 45,
+      "game_tensor_shape": [
+        46,
+        8,
+        8,
+        19
+      ],
+      "move_tensor_shape": [
+        45,
+        64,
+        64,
+        5
+      ],
+      "nonzeros_game_tensor": 10729,
+      "max_move_operator_error": 0.0,
+      "final_material": -21.0
+    },
+    "evergreen_1852": {
+      "title": "Anderssen vs. Dufresne, Berlin 1852 (Evergreen Game)",
+      "plies": 47,
+      "game_tensor_shape": [
+        48,
+        8,
+        8,
+        19
+      ],
+      "move_tensor_shape": [
+        47,
+        64,
+        64,
+        5
+      ],
+      "nonzeros_game_tensor": 10123,
+      "max_move_operator_error": 3.725290298461914e-09,
+      "final_material": -12.0
+    },
+    "opera_1858": {
+      "title": "Morphy vs. Duke Karl / Count Isouard, Paris 1858 (Opera Game)",
+      "plies": 33,
+      "game_tensor_shape": [
+        34,
+        8,
+        8,
+        19
+      ],
+      "move_tensor_shape": [
+        33,
+        64,
+        64,
+        5
+      ],
+      "nonzeros_game_tensor": 9624,
+      "max_move_operator_error": 3.725290298461914e-09,
+      "final_material": -10.0
+    },
+    "paulsen_morphy_1857": {
+      "title": "Paulsen vs. Morphy, New York 1857 (the Qxf3 queen sacrifice)",
+      "plies": 56,
+      "game_tensor_shape": [
+        57,
+        8,
+        8,
+        19
+      ],
+      "move_tensor_shape": [
+        56,
+        64,
+        64,
+        5
+      ],
+      "nonzeros_game_tensor": 7972,
+      "max_move_operator_error": 3.725290298461914e-09,
+      "final_material": -2.0
+    },
+    "steinitz_bardeleben_1895": {
+      "title": "Steinitz vs. von Bardeleben, Hastings 1895",
+      "plies": 49,
+      "game_tensor_shape": [
+        50,
+        8,
+        8,
+        19
+      ],
+      "move_tensor_shape": [
+        49,
+        64,
+        64,
+        5
+      ],
+      "nonzeros_game_tensor": 11385,
+      "max_move_operator_error": 3.725290298461914e-09,
+      "final_material": 3.0
+    }
+  }
+}

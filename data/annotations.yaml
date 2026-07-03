@@ -1,0 +1,86 @@
+# Hand-annotated key moments for the bundled games.
+#
+# FIXED PRE-ANALYSIS: this file was written together with data/games.py,
+# BEFORE any attribution or decomposition code was run on these games
+# (see git history). It is the ground truth for hypotheses H1-H4 and must
+# not be edited after experiments start.
+#
+# Conventions:
+#   ply: 0-based index into the list of positions (0 = initial position);
+#        the annotated position is the one BEFORE the famous move is played,
+#        i.e. boards[ply] with the move being half-move ply+1 of the game.
+#   squares: the squares centrally involved in the tactic at that position
+#            (piece delivering the threat, its target(s), key support/pin
+#            squares), as identified in standard published analysis.
+
+legall_1750:
+  - ply: 8
+    move: "Nxe5"
+    description: "The Legal trap: knight abandons the queen to win f7/e5"
+    squares: [f3, e5, g4, d1]
+  - ply: 12
+    move: "Nd5#"
+    description: "Mate net: two knights and the f7 bishop"
+    squares: [c3, d5, e5, f7]
+
+immortal_1851:
+  - ply: 34
+    move: "Bd6"
+    description: "Both rooks offered; bishop cuts the queen out of defense"
+    squares: [f4, d6, b2, a1, g1]
+  - ply: 40
+    move: "Nxg7+"
+    description: "Knight sacrifice starting the forced mate"
+    squares: [f5, g7, d8, e7]
+  - ply: 44
+    move: "Be7#"
+    description: "Final mate: bishop supported by the knight pair"
+    squares: [d6, e7, d5, d8, f6]
+
+evergreen_1852:
+  - ply: 36
+    move: "Rad1"
+    description: "The famous quiet rook move preparing Qxd7+"
+    squares: [a1, d1, d7, f3]
+  - ply: 40
+    move: "Qxd7+"
+    description: "Queen sacrifice on d7"
+    squares: [a4, d7, d1, e8]
+  - ply: 46
+    move: "Bxe7#"
+    description: "Mate with the a3 bishop after the d7 discoveries"
+    squares: [a3, e7, d7, f8]
+
+opera_1858:
+  - ply: 18
+    move: "Nxb5"
+    description: "Knight sacrifice on b5 to rip open the queenside"
+    squares: [c3, b5, g5, f6]
+  - ply: 24
+    move: "Rxd7"
+    description: "Exchange sacrifice on the pinned knight"
+    squares: [d1, d7, b5, d8]
+  - ply: 30
+    move: "Qb8+"
+    description: "Queen sacrifice forcing Rd8 mate"
+    squares: [b3, b8, d1, d7, d8]
+
+paulsen_morphy_1857:
+  - ply: 33
+    move: "Qxf3"
+    description: "Morphy's queen sacrifice to shred the king's shelter"
+    squares: [d3, f3, g2, g1]
+  - ply: 37
+    move: "Bh3"
+    description: "Quiet bishop move sustaining the attack on g2"
+    squares: [d7, h3, g2, g6]
+
+steinitz_bardeleben_1895:
+  - ply: 32
+    move: "d5"
+    description: "Central break opening lines toward the uncastled king"
+    squares: [d4, d5, c6, e6]
+  - ply: 42
+    move: "Rxe7+"
+    description: "Start of the immortal rook-walk combination"
+    squares: [e1, e7, g5, g4]
