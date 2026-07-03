@@ -86,15 +86,4 @@ line, and reviews ([2209.09098](https://arxiv.org/pdf/2209.09098),
 motivates asking how much multilinear structure chess objects themselves have
 (Track A) rather than only using TT as a compression trick.
 
-## Consequences for our claims
 
-- Main track (first-order square attribution on games): **not novel as a
-  method** — SARFA and Spinnato 2025 precede us; our contribution is the
-  pre-registered tactic-ground-truth evaluation, the negative control, and the
-  finding that heuristic coalition games are near-rank-4 multilinear.
-- Track A: claim as "first tensor-rank analysis of a tablebase that we could
-  find"; hedge accordingly.
-- Track B: claim the *semantic ground-truth benchmark* angle, cite shapiq and
-  Faith-Shap as the estimator-benchmark context, ChessQA for motif labels.
-- Track C: claim only the unsupervised + random-init-control methodology;
-  McGrath et al. own the concept-probing result.
