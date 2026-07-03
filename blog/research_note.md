@@ -82,10 +82,7 @@ an obvious target for the same decompositions, provided one is careful to
 compare everything against an untrained network of the same shape. Each of
 these deserves more space than a paragraph, so they will come separately.
 
-What I take away is not that tensor methods are "the right representation"
-for chess. The experiment can't establish that, and I don't believe it yet
-myself. What it suggests is narrower and, to me, more interesting: the
-multilinear view exposes questions that are awkward to even ask in the
+The multilinear view exposes questions that are hard to even pose in the
 sequential one. Can strategic motifs emerge as tensor components? Do the
 interactions between pieces have a measurable order — are some tactics
 intrinsically pairwise and others intrinsically three-way? Can decompositions
