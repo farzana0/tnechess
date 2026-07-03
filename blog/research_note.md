@@ -1,21 +1,23 @@
 # Looking at Chess Through Tensor Decompositions
 
-Chess is almost always represented as a sequence: position, move, position,
-move. That representation is so natural that it's easy to forget it is a
-choice. But most of the quantities that matter in chess don't live on a line.
-They live on grids and products of grids — pieces on squares, squares over
-time, two players' pieces interacting with each other. A game is arguably
-less like a sentence and more like a block of structured data with several
-axes: rank, file, piece type, time.
+Chess is almost always written down as a sequence: position, move, position,
+move — a game unspooling one ply at a time, like a sentence. The notation is
+so natural that it's easy to forget it is a choice. But very little of what
+matters in chess lives on a line. A knight's influence spreads over a grid of
+squares; a pawn structure is a shape, not a list; two armies press against
+each other in space while the position drifts through time. Stack the
+snapshots of a game on top of one another and what you are holding looks less
+like a sentence and more like a solid block of structured data — ranks,
+files, piece types, time, each along its own axis.
 
-That made me wonder what happens if you take the multilinear view seriously.
-Represent a position as a stack of 8×8 planes, one per piece type and color.
-Stack the positions of a game along a time axis and you get a tensor. Once
-you say the word "tensor," a different toolbox becomes available — low-rank
-decompositions, multilinear surrogate models, structured factorizations —
-none of which has anything to do with playing better chess. The point isn't
-engine strength. The point is understanding structure: does chess, viewed
-this way, have any?
+A block with axes is a tensor. So I wondered what happens if you take that
+reading seriously: represent a position as a stack of 8×8 planes, one per
+piece type and color, and stack those boards along a time axis. It is a small
+change in viewpoint, but it makes an entirely different set of mathematical
+tools available — low-rank decompositions, multilinear surrogate models,
+structured factorizations. None of these has anything to do with playing
+better chess; the point isn't engine strength. The point is understanding
+structure: does chess, viewed this way, have any?
 
 Before that toolbox can tell you anything, there's a question that has to
 come first: does the multilinear view *preserve* the game, or does it flatten
