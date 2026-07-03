@@ -7,8 +7,8 @@ actually track anything chess-meaningful, or are they noise?**
 
 This is exploratory research, not a product. Hypotheses, metrics, and thresholds
 were fixed in [`experiments/PREREGISTRATION.md`](experiments/PREREGISTRATION.md)
-before any experiment ran, and the results — including failures — are reported
-as-is in [`RUN_REPORT.md`](RUN_REPORT.md) and [`blog/tenchess.md`](blog/tenchess.md).
+before any experiment ran; results land in `results/`, and a short narrative
+write-up is in [`blog/research_note.md`](blog/research_note.md).
 
 ## What is in here
 
@@ -46,5 +46,4 @@ noted in the output.
 
 The value functions are hand-tuned heuristics, the data is six games, the
 surrogate is low-rank, and Shapley estimates are sampled. None of the numbers
-here should be read as more than a first probe. See the Limitations section of
-the blogpost before quoting anything.
+here should be read as more than a first probe.
